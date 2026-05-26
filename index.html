@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundito de Igna y Mor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" aria-live="polite">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Argentina + Paraguay</p>
+        <h1 id="page-title"><span>Mundito de</span> <span>Igna y Mor</span></h1>
+        <p class="intro">Un mapa chiquito para vos, echo por MI heehe, donde cada lugar guarda algo de estos casi 3 meses.</p>
+      </div>
+      <div class="status-card">
+        <span class="status-label">Recuerdos vistos</span>
+        <strong><span id="visited-count">0</span>/8</strong>
+      </div>
+    </section>
+
+    <section class="world-shell" aria-label="Mapa interactivo de su mundito">
+      <div class="sky-glow"></div>
+      <div class="world-map">
+        <div class="river" aria-hidden="true"></div>
+        <div class="heart-plaza" aria-hidden="true">
+          <span></span>
+        </div>
+
+        <button class="place place-home" data-place="home" type="button">
+          <span class="place-icon">🏠</span>
+          <span class="place-name">Casa Mor</span>
+        </button>
+        <button class="place place-tulips" data-place="tulips" type="button">
+          <span class="place-icon">🌷</span>
+          <span class="place-name">Jardín Tul</span>
+        </button>
+        <button class="place place-bridge" data-place="bridge" type="button">
+          <span class="place-icon">🌉</span>
+          <span class="place-name">Puente AR-PY</span>
+        </button>
+        <button class="place place-music" data-place="music" type="button">
+          <span class="place-icon">🎤</span>
+          <span class="place-name">Cafecito Sabrina</span>
+        </button>
+        <button class="place place-arcade" data-place="arcade" type="button">
+          <span class="place-icon">🎮</span>
+          <span class="place-name">Arcade Duo</span>
+        </button>
+        <button class="place place-moon" data-place="moon" type="button">
+          <span class="place-icon">🌙</span>
+          <span class="place-name">Luna de llamada</span>
+        </button>
+        <button class="place place-paint" data-place="paint" type="button">
+          <span class="place-icon">✨</span>
+          <span class="place-name">Dibujito nuestro</span>
+        </button>
+        <button class="place place-final" data-place="final" type="button" disabled>
+          <span class="place-icon">💌</span>
+          <span class="place-name">Portal final</span>
+        </button>
+      </div>
+    </section>
+
+    <nav class="dock" aria-label="Atajos del mapa">
+      <button data-place="home" type="button">Casa</button>
+      <button data-place="tulips" type="button">Tul</button>
+      <button data-place="bridge" type="button">Distancia</button>
+      <button data-place="music" type="button">Sabrina</button>
+      <button data-place="arcade" type="button">Duo</button>
+    </nav>
+  </main>
+
+  <dialog class="memory-modal" id="memory-modal">
+    <article class="memory-card">
+      <button class="close-modal" type="button" aria-label="Cerrar recuerdo">×</button>
+      <div class="memory-media" id="memory-media"></div>
+      <div class="memory-copy">
+        <p class="memory-kicker" id="memory-kicker"></p>
+        <h2 id="memory-title"></h2>
+        <p id="memory-text"></p>
+      </div>
+    </article>
+  </dialog>
+
+  <template id="tpl-home">
+    <img src="batul.png" alt="Batul con auriculares rosas">
+  </template>
+
+  <template id="tpl-tulips">
+    <img class="memory-contain" src="tulipan.png" alt="Tulipanes rosas para Mor">
+  </template>
+
+  <template id="tpl-bridge">
+    <div class="food-plate" aria-hidden="true">
+      <span class="chipa"></span>
+      <span class="empanada one"></span>
+      <span class="empanada two"></span>
+    </div>
+  </template>
+
+  <template id="tpl-music">
+    <img src="sabrina.png" alt="Poster de Sabrina Carpenter">
+  </template>
+
+  <template id="tpl-arcade">
+    <div class="game-panel" aria-hidden="true">
+      <span>DUO</span>
+      <div class="lanes"><i></i><i></i><i></i></div>
+      <strong>Igna + Mor</strong>
+    </div>
+  </template>
+
+  <template id="tpl-moon">
+    <img class="chat-shot" src="chat.png" alt="Captura de chat tierno entre ustedes">
+  </template>
+
+  <template id="tpl-paint">
+    <img class="memory-contain" src="nuestrodibujo.png" alt="Dibujo de Igna y Mor">
+  </template>
+
+  <template id="tpl-final">
+    <div class="final-letter">
+      <img src="batul-alt.png" alt="Otra foto de Batul sonriendo">
+      <p>Mor, posta que sin importar la distancia cuando apareces vos, mi dia encuentra lugar para siempre estar cómodo. Gracias</p>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
